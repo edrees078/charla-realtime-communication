@@ -713,3 +713,14 @@ body.dark-mode #callControlPanel #callTimer {
 
 
 
+
+/* Respect reduced-motion preferences for the theme toggle. */
+@media (prefers-reduced-motion: reduce) {
+  #toggleDarkMode {
+    transition: none;
+  }
+
+  #toggleDarkMode:hover {
+    transform: none;
+  }
+}
