@@ -101,3 +101,10 @@ body {
 .form-card a:hover {
   text-decoration: underline;
 }
+
+/* Apply hover feedback immediately when reduced motion is preferred. */
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+}
