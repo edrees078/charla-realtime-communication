@@ -54,6 +54,7 @@ body {
 }
 
 .form-card input {
+  font-size: inherit;
   width: 100%;
   padding: 10px;
   margin-bottom: 15px;
