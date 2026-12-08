@@ -96,7 +96,7 @@ body {
 
 .form-card a {
   color: #44d7b6;
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 .form-card a:hover {
