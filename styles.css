@@ -732,3 +732,10 @@ body.dark-mode #callControlPanel #callTimer {
   outline: 2px solid currentColor;
   outline-offset: -2px;
 }
+
+/* Keep long usernames and group names within sidebar list items. */
+#userList li,
+#groupList li,
+#groupUserSelectionList li {
+  overflow-wrap: anywhere;
+}
