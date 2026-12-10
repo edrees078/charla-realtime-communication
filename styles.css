@@ -714,8 +714,10 @@ body.dark-mode #callControlPanel #callTimer {
 
 
 
-/* Respect reduced-motion preferences for the theme toggle. */
+/* Respect reduced-motion preferences for call buttons and the theme toggle. */
 @media (prefers-reduced-motion: reduce) {
+  #incomingCallModal button,
+  #outgoingCallModal button,
   #toggleDarkMode {
     transition: none;
   }
