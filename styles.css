@@ -62,6 +62,7 @@
 
 #callerName,
 #outgoingCallerName {
+  overflow-wrap: anywhere;
   font-size: 1.3em; /* Highlight caller name */
   font-weight: bold;
   margin-bottom: 15px;
