@@ -431,7 +431,12 @@ h2,
 
 /* Chat Header (green bar) */
 #chatHeader {
-  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25em;
+  overflow-wrap: anywhere;
   padding: 10px;
   background-color: #3a9827;
   color: white;
@@ -582,9 +587,6 @@ body.dark-mode #sidebar h3 {
    Call / Hangup / Modal
 =========================== */
 #startCallButton {
-  position: absolute;
-  right: 20px;
-  top: 5px;
   display: none; /* Shown only in private chats */
   padding: 8px 16px;
   background-color: #115c27;
