@@ -27,6 +27,8 @@
   background-color: #2e2e2e; /* Slightly lighter for dark mode compatibility */
   color: #ffffff;
   padding: 25px; /* Increase padding for better spacing */
+  max-height: calc(100vh - 72px); /* Leave room for padding, borders, and screen margins. */
+  overflow-y: auto;
   z-index: 9999;
   display: none;
   text-align: center;
