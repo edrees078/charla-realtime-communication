@@ -33,7 +33,8 @@
   display: none;
   text-align: center;
   border-radius: 12px; /* More rounded corners for a modern look */
-  min-width: 250px; /* Slightly larger for better visibility */
+  min-width: min(250px, calc(100vw - 72px));
+  max-width: calc(100vw - 72px); /* Account for padding, borders, and screen margins. */
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); /* Deeper shadow for better focus */
   border: 1px solid #444444; /* Subtle border for separation */
 }
