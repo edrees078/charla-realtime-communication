@@ -85,6 +85,11 @@ body {
   transition: background 0.3s ease;
 }
 
+.btn:focus-visible {
+  outline: 2px solid #44d7b6;
+  outline-offset: 3px;
+}
+
 .btn:hover {
   background: #37c0a2;
 }
