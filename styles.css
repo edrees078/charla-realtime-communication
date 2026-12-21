@@ -168,6 +168,7 @@ body.dark-mode {
 
 #sidebar input,
 #sidebar button {
+  box-sizing: border-box;
   width: 100%;
   padding: 10px;
   margin-bottom: 10px;
