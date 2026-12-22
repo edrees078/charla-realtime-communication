@@ -559,6 +559,11 @@ body.dark-mode #sidebar h3 {
   border: 1px solid #ccc;
 }
 
+#inputContainer input:focus-visible {
+  outline: 2px solid #4285f4;
+  outline-offset: 2px;
+}
+
 #inputContainer button {
   margin-left: 10px;
   padding: 10px 20px;
