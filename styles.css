@@ -646,6 +646,8 @@ body.dark-mode #sidebar h3 {
   right: 20px;
   width: 200px;
   max-width: calc(100vw - 70px); /* Allow for padding and 20px side margins. */
+  max-height: calc(100vh - 70px); /* Allow for padding and 20px vertical margins. */
+  overflow-y: auto;
   background-color: #fff; /* Light background */
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.2);
