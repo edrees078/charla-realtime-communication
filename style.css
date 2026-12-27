@@ -85,7 +85,8 @@ body {
   transition: background 0.3s ease;
 }
 
-.btn:focus-visible {
+.btn:focus-visible,
+.form-card a:focus-visible {
   outline: 2px solid #44d7b6;
   outline-offset: 3px;
 }
